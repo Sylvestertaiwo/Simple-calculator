@@ -68,3 +68,17 @@ body::before{
     align-items: flex-end;
     color: rgb(48, 47, 47);
 }
+
+@media (max-width : 400px) {
+    .cell{
+        height: 60px;
+        width: 70px;
+    }
+}
+@media (min-height: 1000px) {
+    .cell{
+        width: 12vw;
+        height: 8dvh;
+        font-size: 32px;
+    }
+}
