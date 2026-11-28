@@ -86,18 +86,10 @@ body::before{
         border-spacing: 9px;
     }
     .screenbox{
-        padding: 10px 15px;
         height: 6rem;
         border-top: 60px solid silver;
     }
     .screen{
-        font-size: 23px;
-        overflow: hidden;
-        contain: inline-size;
-        width: 100%;
-        display: flex;
-        justify-content: end;
-        align-items: flex-end;
-        color: rgb(48, 47, 47);
+        font-size: 36px;
     }
 }
